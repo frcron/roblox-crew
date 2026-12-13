@@ -1,0 +1,8 @@
+{
+  "name": "roblox-crew",
+  "version": "1.0.0",
+  "description": "A 9-agent Roblox development crew for Claude Code: plan, build, playtest and review Roblox games.",
+  "author": { "name": "roblox-crew contributors" },
+  "license": "MIT",
+  "keywords": ["roblox", "luau", "gamedev", "agents", "roblox-studio"]
+}

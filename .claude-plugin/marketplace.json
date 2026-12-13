@@ -1,0 +1,12 @@
+{
+  "name": "roblox-crew",
+  "owner": { "name": "roblox-crew contributors" },
+  "metadata": { "description": "Roblox development crew plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "roblox-crew",
+      "source": "./plugins/roblox-crew",
+      "description": "A 9-agent Roblox development crew for Claude Code: plan, build, playtest and review Roblox games."
+    }
+  ]
+}
