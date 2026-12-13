@@ -1,7 +1,7 @@
 ---
 name: crew
 description: "The Roblox development crew: 9 specialist subagents (atlas, forge, circuit, pixel, mason, nova, sentinel, player, verdict) for any Roblox game. Use when the user types /crew, names a crew agent, or asks to build, ship, review or critique Roblox work with the crew."
-argument-hint: "[agent|build|ship|review|models|help] [--model opus|sonnet|haiku] [agent=model] [task]"
+argument-hint: "[agent|build|ship|review|models|help] [--model <model>] [agent=<model>] [task]"
 ---
 
 # /crew: the Roblox development crew
@@ -24,17 +24,17 @@ You (the main session) dispatch the crew. Subagents cannot spawn subagents, so e
 | verdict | Design judge: critique, questions, economy, final decision (read-only) |
 
 ## Choosing the model
-Each agent has a default model: atlas, circuit and verdict use opus; the rest use sonnet. The user can override it anywhere in the arguments, and you remove the option before reading the command:
-- `--model <name>` (opus, sonnet or haiku): every agent this command launches uses that model.
+Every agent can run on any model. Each has a default (atlas, circuit and verdict: opus at high effort; the rest: sonnet at medium effort). The user can override the model anywhere in the arguments, and you remove the option before reading the command:
+- `--model <name>`: every agent this command launches uses that model. Any model the Agent tool accepts works (for example opus, sonnet, haiku or fable).
 - `<key>=<name>`, for example `forge=opus` or `player=haiku`: only that agent uses that model. Several may be given; this wins over `--model`.
 
-Pass the chosen model as the Agent tool's `model` parameter. With no override, leave `model` out so the agent's default applies. If a model name is not opus, sonnet or haiku, say so and use the default. Mention the chosen models in the summary.
+Pass the chosen model as the Agent tool's `model` parameter. With no override, leave `model` out so the agent's default applies. If the Agent tool rejects a model name, say so and use the default. Mention the chosen models in the summary.
 
 ## Commands
 Take the first word of the arguments (after removing model options), lowercased.
 
 - **(empty)**: print the roster. Launch nobody.
-- **models**: print each agent's default model (above) and how to override it. Launch nobody.
+- **models**: print each agent's default model and effort (above) and how to override the model. Launch nobody. Launch nobody.
 - **help**: list these commands with one example each. Launch nobody.
 - **an agent key** + task: spawn that agent with the task, the working directory and any files or Studio state the user mentioned. With no task, say what the agent does and ask for one.
 - **build** + task:
