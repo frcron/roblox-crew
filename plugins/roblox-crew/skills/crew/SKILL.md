@@ -34,7 +34,7 @@ Pass the chosen model as the Agent tool's `model` parameter. With no override, l
 Take the first word of the arguments (after removing model options), lowercased.
 
 - **(empty)**: print the roster. Launch nobody.
-- **models**: print each agent's default model and effort (above) and how to override the model. Launch nobody. Launch nobody.
+- **models**: print each agent's default model and effort (above) and how to override the model. Launch nobody.
 - **help**: list these commands with one example each. Launch nobody.
 - **an agent key** + task: spawn that agent with the task, the working directory and any files or Studio state the user mentioned. With no task, say what the agent does and ask for one.
 - **build** + task:
